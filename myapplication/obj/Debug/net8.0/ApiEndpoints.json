@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "myapplication.Controllers.ParkingLotController",
+    "Method": "ParkVehicle",
+    "RelativePath": "api/ParkingLot/Park",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicle",
+        "Type": "myapplication.Models.Vehicle",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "myapplication.Controllers.ParkingLotController",
+    "Method": "GetParkingLotStatus",
+    "RelativePath": "api/ParkingLot/Status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "myapplication.Controllers.ParkingLotController",
+    "Method": "UnParkvehicle",
+    "RelativePath": "api/ParkingLot/UnPark",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "myapplication.Controllers.ParkingLotController",
+    "Method": "GetVehicleStatus",
+    "RelativePath": "api/ParkingLot/VehicleStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
